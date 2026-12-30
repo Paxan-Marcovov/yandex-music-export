@@ -1,0 +1,9 @@
+build/
+dist/
+lib/
+__pycache__/
+.pytest_cache/
+*.spec
+# личное: вход в аккаунт и ваши треки
+вход.dat
+Мои треки/
